@@ -24,4 +24,4 @@
 
 ## Work with us
 
-Want your next marketing decision backed by data? Write to **[office@performromance.com](mailto:office@performromance.com)** and we will get back to you within one working day.
+Want your next marketing decision backed by data? Write to **[office@performromance.com](mailto:office@performromance.com)**.
