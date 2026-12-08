@@ -22,20 +22,6 @@
 
 ---
 
-## About us
-
-PerformRomance is a small team that loves performance marketing. Each of us looks at a campaign from a different angle, and together that gives your strategy a complete concept and the right drive.
-
-## What we do
-
-| | |
-|---|---|
-| **Analysis & KPIs** | We go through your current numbers in detail and then define the KPIs that matter with you. |
-| **Strategy & roadmap** | Big goals need to be set first. We put them into a clear roadmap. |
-| **Paid media** | Joined-up campaigns on Google Ads and Meta (Facebook and Instagram) Ads. |
-| **Tracking & reporting** | Clean conversion tracking and regular reports, so you know what your customers want and your conversion rate keeps going up. |
-| **Performance monitoring** | Our own monitoring software lets you watch your KPIs pick up speed, live. |
-
 ## Work with us
 
 Tell us a little about your company at **[office@performromance.com](mailto:office@performromance.com)** and we will reply within 24 hours on working days.
