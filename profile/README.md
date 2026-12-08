@@ -24,4 +24,4 @@
 
 ## Work with us
 
-Tell us a little about your company at **[office@performromance.com](mailto:office@performromance.com)** and we will reply within 24 hours on working days.
+Want your next marketing decision backed by data? Write to **[office@performromance.com](mailto:office@performromance.com)** and we will get back to you within one working day.
