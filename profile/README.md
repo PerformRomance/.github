@@ -8,7 +8,7 @@
   </a>
 </p>
 
-<h3 align="center">We do the talking on the track. We accelerate your online performance.</h3>
+<h3 align="center">Data-driven decisions. Measurable growth.</h3>
 
 <p align="center">
   Performance marketing agency from Graz, Austria
